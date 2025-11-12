@@ -1,3 +1,8 @@
+/* Modify the files to use a grid layout.
+You should only have minimal changes to the HTML; most of your changes should be in the CSS.
+Come up with a reasonable site layout with your partner, then implement it. 
+Make sure all your files are pushed to GitHub and that you publish a GitHub pages website. */
+
 body {
   font-family: Arial, Helvetica, sans-serif;
   background: #f7f7f7;
@@ -8,7 +13,7 @@ body {
 
 header, nav, main, footer, aside, section {
   background: #ffffff;
-  border: 1px solid #dcdcdc;
+  border: 3px solid #686868;
   margin: 12px;
   padding: 16px;
 }
@@ -29,6 +34,9 @@ nav ul {
   padding-left: 24px; 
 }
 
+nav li {
+  padding-top: 50px;
+}
 
 img {
   border: 1px solid #e0e0e0;
@@ -56,4 +64,40 @@ a {
 
 a:hover {
   text-decoration: underline;
+}
+
+header {
+  grid-area: h;
+  text-align: center;
+  width: 100%;
+}
+
+nav {
+  grid-area: n;
+  width: 100%;
+  text-size-adjust: 100%;
+}
+
+footer {
+  grid-area: f;
+}
+
+main {
+  grid-area: m;
+}
+
+
+#logo {
+  grid-area: p;
+  width: 85%;
+  height: 150px;
+}
+
+#container {
+  display: grid;
+  grid-template-columns: 1fr 2fr 2fr 2fr;
+  grid-template-areas:
+  "p h h h"
+  "n m m m"
+  "f f f f";
 }
